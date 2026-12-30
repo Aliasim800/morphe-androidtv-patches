@@ -8,7 +8,7 @@ object AppCompatibilities {
 
     val PARAMOUNT_TV = Compatibility(
     name = "Paramount+ Android TV",
-    packageName = "com.cbs.ott",
+    packageName = "com.cbs.ca",
     formFactor = FormFactor.TV,
     appIconColor = 0x0064FF,
     targets = listOf(
@@ -17,6 +17,7 @@ object AppCompatibilities {
         // Not yet verified on this build: pause ads, mid-rolls on TV episodes, live slate.
         // All three fingerprints resolve unchanged; the two patched AVIA methods are
         // instruction-identical to 16.21.0.
+        AppTarget("17.5.0"),
         AppTarget("17.3.0", isExperimental = true),
         AppTarget("16.19.0"),
         AppTarget("16.17.0"),
