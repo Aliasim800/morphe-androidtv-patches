@@ -17,6 +17,7 @@ object AppCompatibilities {
         // Not yet verified on this build: pause ads, mid-rolls on TV episodes, live slate.
         // All three fingerprints resolve unchanged; the two patched AVIA methods are
         // instruction-identical to 16.21.0.
+        // International Paramount+ Android TV build.
         AppTarget("17.5.0"),
         AppTarget("17.3.0", isExperimental = true),
         AppTarget("16.19.0"),
